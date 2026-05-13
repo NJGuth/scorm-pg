@@ -1,0 +1,165 @@
+<?xml version="1.0" ?>
+<manifest identifier="_mPpSnqJaEgDia0H8ts04an_a2kfA6iecd7n8_8p" version="1"
+  xmlns="http://www.imsproject.org/xsd/imscp_rootv1p1p2"
+  xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_rootv1p2"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://www.imsproject.org/xsd/imscp_rootv1p1p2 imscp_rootv1p1p2.xsd
+                      http://www.adlnet.org/xsd/adlcp_rootv1p2 adlcp_rootv1p2.xsd">
+  <metadata>
+    <schema>ADL SCORM</schema>
+    <schemaversion>1.2</schemaversion>
+    <adlcp:location>metadata.xml</adlcp:location> 
+  </metadata>
+  <organizations default="articulate_rise">
+      <organization identifier="articulate_rise">
+      <title>ASCO Leading the Organization Learning Lab</title>
+      <item identifier="i1" identifierref="r1" isvisible="true">
+        <title>ASCO Leading the Organization Learning Lab</title>
+        <adlcp:datafromlms>eyJjcHYiOiJjZDduOF84cCIsInJsZCI6ZmFsc2V9</adlcp:datafromlms>
+      </item>
+    </organization>
+  </organizations>
+  <resources>
+    <resource identifier="r1" type="webcontent" adlcp:scormtype="sco" href="scormdriver/indexAPI.html">
+      <!-- SCORMDRIVER STUFF -->
+      <file href="scormdriver/indexAPI.html" />
+      <file href="scormdriver/preloadIntegrity.js" />
+      <file href="scormdriver/driverOptions.js" />
+      <file href="scormdriver/AICCComm.html" />
+      <file href="scormdriver/auto-scripts/AutoBookmark.js" />
+      <file href="scormdriver/auto-scripts/AutoCompleteSCO.js" />
+      <file href="scormdriver/auto-scripts/CourseExit.js" />
+      <file href="scormdriver/blank.html" />
+      <file href="scormdriver/goodbye.html" />
+      <file href="scormdriver/scormdriver.js" />
+      <file href="scormdriver/browsersniff.js" />
+
+      <!-- RUNTIME COMMON STUFF -->
+      <file href="scormcontent/index.html" />
+
+      
+        <file href="scormcontent/lib/fonts/icomoon.ttf"/>
+        <file href="scormcontent/lib/fonts/icomoon.woff"/>
+
+        <file href="scormcontent/lib/icomoon.css"/>
+        <file href="scormcontent/lib/player-0.0.11.min.js"/>
+        <file href="scormcontent/lib/lzwcompress.js"/>
+      
+
+      <!-- FRONTEND BUNDLE ASSETS -->
+      <file href="scormcontent/lib/rise/aa3e632e.js" />
+<file href="scormcontent/lib/rise/7e9de40a.css" />
+<file href="scormcontent/lib/rise/fd472a86.js" />
+<file href="scormcontent/lib/rise/08afe37e.css" />
+<file href="scormcontent/lib/rise/63a0c67a.js" />
+<file href="scormcontent/lib/rise/51713088.js" />
+<file href="scormcontent/lib/rise/8a3bdb69.js" />
+<file href="scormcontent/lib/rise/6e309c31.js" />
+<file href="scormcontent/lib/rise/db85f2af.js" />
+<file href="scormcontent/lib/rise/85d1a805.js" />
+<file href="scormcontent/lib/rise/14dc54f9.js" />
+<file href="scormcontent/lib/rise/c5e87f97.js" />
+<file href="scormcontent/lib/rise/bc18f907.js" />
+<file href="scormcontent/lib/rise/ccdec15f.js" />
+<file href="scormcontent/lib/rise/0bcec83e.js" />
+<file href="scormcontent/lib/rise/6042b8ee.js" />
+<file href="scormcontent/lib/rise/d748010f.js" />
+<file href="scormcontent/lib/rise/7c2963ab.js" />
+<file href="scormcontent/lib/learn_dist/entry.js" />
+<file href="scormcontent/lib/learn_dist/5023a180.js" />
+<file href="scormcontent/lib/learn_dist/14ac1003.css" />
+<file href="scormcontent/lib/learn_dist/806c727e.js" />
+<file href="scormcontent/lib/mondrian/entry.js" />
+<file href="scormcontent/lib/mondrian/bf15d177.js" />
+<file href="scormcontent/lib/mondrian/358a8508.js" />
+<file href="scormcontent/lib/mondrian/c8e0e29d.js" />
+<file href="scormcontent/lib/mondrian/09e37aee.js" />
+<file href="scormcontent/lib/mondrian/196251cf.js" />
+<file href="scormcontent/lib/sandbox/sandbox.html" />
+<file href="scormcontent/lib/sandbox/5049d5f6.js" />
+<file href="scormcontent/lib/sandbox/4adfab46.css" />
+
+
+      <!-- RUNTIME CONTENT STUFF -->
+      <file href="scormcontent/lib/fonts/Lato2-Regular.woff" />
+<file href="scormcontent/lib/fonts/Lato2-Light.woff" />
+<file href="scormcontent/lib/fonts/Lato2-Italic.woff" />
+<file href="scormcontent/lib/fonts/Lato2-Bold.woff" />
+<file href="scormcontent/lib/fonts/Lato2-Black.woff" />
+<file href="scormcontent/lib/fonts/Merriweather-Black.woff" />
+<file href="scormcontent/lib/fonts/Merriweather-Italic.woff" />
+<file href="scormcontent/lib/fonts/Merriweather-Bold.woff" />
+<file href="scormcontent/lib/fonts/Merriweather-Regular.woff" />
+<file href="scormcontent/lib/fonts/Merriweather-Light.woff" />
+<file href="scormcontent/assets/f6Xka4GKjpk2YpN7.jpg" />
+<file href="scormcontent/assets/5qrvly/mountains.jpg" />
+<file href="scormcontent/assets/stock-image.jpg" />
+<file href="scormcontent/assets/pmTRk9/quote_background.jpg" />
+<file href="scormcontent/assets/Blaise_Pascal_Versailles.jpg" />
+<file href="scormcontent/assets/Oscar%20Wilde.jpg" />
+<file href="scormcontent/assets/Google_2000.png" />
+<file href="scormcontent/assets/ikea-flatpack-furniture-1.jpg" />
+<file href="scormcontent/assets/netflix.jpg" />
+<file href="scormcontent/assets/GettyImages-stevejobsiphone175852268.webp" />
+<file href="scormcontent/assets/The%20dreamer.png" />
+<file href="scormcontent/assets/The%20realist.png" />
+<file href="scormcontent/assets/the%20critic.png" />
+<file href="scormcontent/assets/trader%20joes.png" />
+<file href="scormcontent/assets/N0po2y/stock-image.jpg" />
+<file href="scormcontent/assets/developing%20your%20strategy%20playbook.png" />
+<file href="scormcontent/assets/idk_who_this_is_ginny_rometty.jpg" />
+<file href="scormcontent/assets/behavior_iceberg.jpg" />
+<file href="scormcontent/assets/Imperative.png" />
+<file href="scormcontent/assets/Ability.png" />
+<file href="scormcontent/assets/Strategy.png" />
+<file href="scormcontent/assets/Support.png" />
+<file href="scormcontent/assets/Motivation.png" />
+<file href="scormcontent/assets/oZPp3L/stock-image.jpg" />
+<file href="scormcontent/assets/u59Y6S/stock-image.jpg" />
+<file href="scormcontent/assets/zrltta/stock-image.jpg" />
+<file href="scormcontent/assets/5%20beliefs.jpg" />
+<file href="scormcontent/assets/MGYawCMhxg5JyvLn_72_full.png" />
+<file href="scormcontent/assets/vLyO50Rxoyyqp1jX_112_full.png" />
+<file href="scormcontent/assets/wxtMK5UpyuHaOwhr_139_full.png" />
+<file href="scormcontent/assets/KMaC5d0qlOz-jsWF_18_full.png" />
+<file href="scormcontent/assets/hvt9U_ysjsBiE-x-_11_full.png" />
+<file href="scormcontent/assets/u_VMsa-hZw3ZRokv_59_full.png" />
+<file href="scormcontent/assets/p-5rwPCP8kbKj_OP_42_full.png" />
+<file href="scormcontent/assets/PS20v4JQptCT6eqP_122_full.png" />
+<file href="scormcontent/assets/VSquRgAnbV86L36a_61_full.png" />
+<file href="scormcontent/assets/WNekIWnwKN8VvQGB_116_full.png" />
+<file href="scormcontent/assets/7vS95M-TZxjdLxl__115_full.png" />
+<file href="scormcontent/assets/rrCYPNawRJeLgy2O_80_full.png" />
+<file href="scormcontent/assets/KxU2pNbfQaoTPJNa_107_full.png" />
+<file href="scormcontent/assets/iERsm6_OeEZ7CvA8_140_full.png" />
+<file href="scormcontent/assets/CmpBFYP0sQI-xiPc_78_full.png" />
+<file href="scormcontent/assets/C9FP-zQpr75trQ4f_477_full.png" />
+<file href="scormcontent/assets/dgw0vkHyFEMaqY_d_430_full.png" />
+<file href="scormcontent/assets/qx3V9rcj5s_EoiAo_467_full.png" />
+<file href="scormcontent/assets/S8e_6sP_e92h7kpF_488_full.png" />
+<file href="scormcontent/assets/mx7e-6qABYhXEo8M_428_full.png" />
+<file href="scormcontent/assets/9e7hAGi8sHCvy6OA_470_full.png" />
+<file href="scormcontent/assets/Dd2R07EfbtmRlLWw_497_full.png" />
+<file href="scormcontent/assets/oF7QsNR4DVKcR_0Y_475_full.png" />
+<file href="scormcontent/assets/Nsg0zN0nMlvxVNZn_510_full.png" />
+<file href="scormcontent/assets/4Wuk1kKoX5akDro6_511_full.png" />
+<file href="scormcontent/assets/hI2kH30H96aT1cfI_476_full.png" />
+<file href="scormcontent/assets/fDXD-txIkSQl7vO4_494_full.png" />
+<file href="scormcontent/assets/XdABV-guV5fj5sAM_252_full.png" />
+<file href="scormcontent/assets/ldYEKSyp11YHrIRt_261_full.png" />
+<file href="scormcontent/assets/1V2NAV8s57qMXcrE_280_full.png" />
+<file href="scormcontent/assets/vccbeCqyqcJtypZ3_164_full.png" />
+<file href="scormcontent/assets/TDDk1LyDpk7WPCYF_211_full.png" />
+<file href="scormcontent/assets/piKuanatmHf5JKqu_244_full.png" />
+<file href="scormcontent/assets/UopafQjtJkuQRGwF_162_full.png" />
+<file href="scormcontent/assets/e-tLmVQ7TwrzqU75_236_full.png" />
+<file href="scormcontent/assets/XhqpWuQxdUmlTz82_256_full.png" />
+<file href="scormcontent/assets/D8-A5lKX3v0y5DPs_271_full.png" />
+<file href="scormcontent/assets/qtTEZbF-dVJrESca_242_full.png" />
+<file href="scormcontent/assets/W_qYYyPmdasIuZAj_285_full.png" />
+<file href="scormcontent/assets/ImsuUUDdXe9vpICv_225_full.png" />
+<file href="scormcontent/assets/PHnVTrdcGxhjRX3E_278_full.png" />
+
+    </resource>
+  </resources>
+</manifest>
